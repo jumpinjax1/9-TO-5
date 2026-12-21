@@ -96,16 +96,6 @@ cd YOUR-REPO
 # open index.html in any modern browser
 ```
 
-## Deploy to GitHub Pages
-
-1. Rename the game file to `index.html` and put it in the repo root
-2. Go to **Settings → Pages**
-3. Under **Build and deployment**, choose **Deploy from a branch**
-4. Select `main` and `/ (root)`, then save
-5. Your game goes live at `https://YOUR-USERNAME.github.io/YOUR-REPO/`
-
-Music streams from incompetech.com, so it only plays when the page is served over the web, not inside sandboxed previews.
-
 ## Tech
 
 - HTML5 Canvas 2D, vanilla JavaScript, no frameworks
